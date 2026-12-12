@@ -1,0 +1,32 @@
+import { readFile } from 'node:fs/promises';
+import { expect,test } from '@playwright/test';
+test('normal backup verifies integrity before showing a cancellable restore preview',async({page},testInfo)=>{
+ test.skip(testInfo.project.name!=='chromium','Backup roundtrip runs in Chromium');
+ await page.goto('/profil');
+ await page.getByRole('button',{name:'Profili Düzenle'}).click();
+ await page.getByLabel('İsim').fill('Atlas kontrollü kayıt');
+ await page.getByRole('button',{name:'Profili Kaydet'}).click();
+ await expect(page.getByText('Profil kaydedildi.')).toBeVisible();
+ await page.goto('/veriler');
+ await page.getByRole('button',{name:'Yedek Oluştur',exact:true}).click();
+ const waiting=page.waitForEvent('download');
+ await page.getByRole('button',{name:'Yedeği İndir'}).click();
+ const download=await waiting;
+ const path=testInfo.outputPath('plain.atlasbackup');
+ await download.saveAs(path);
+ const good=await readFile(path);
+ const corrupt=Buffer.from(good);
+ corrupt[corrupt.length-1]^=1;
+ const restore=async(data:Buffer)=>{
+  await page.getByLabel('Atlas yedek dosyası').setInputFiles({name:'atlas-qa.atlasbackup',mimeType:'application/octet-stream',buffer:data});
+  await page.getByRole('button',{name:'Yedeği Doğrula'}).click();
+ };
+ await page.getByRole('button',{name:'Yedekten Geri Yükle',exact:true}).click();
+ await restore(corrupt);
+ await expect(page.getByRole('alert')).toContainText('bütünlüğü doğrulanamadı');
+ await restore(good);
+ await expect(page.getByRole('button',{name:'Verilerimi Değiştir'})).toBeVisible();
+ await page.getByRole('button',{name:'Kapat'}).click();
+ await page.goto('/profil');
+ await expect(page.getByRole('heading',{name:'Atlas kontrollü kayıt'})).toBeVisible();
+});

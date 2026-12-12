@@ -1,0 +1,12 @@
+node_modules/
+dist/
+References/
+public/
+.qa/
+docs/reports/evidence/
+docs/showcase/
+test-results/
+*.json
+*.png
+*.webp
+*.woff2

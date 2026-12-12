@@ -1,0 +1,222 @@
+{
+  "greece": {
+    "file": "greece.webp",
+    "title": "Village of Oia on the Greek Island of Santorini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Village_of_Oia_on_the_Greek_Island_of_Santorini.jpg",
+    "author": "L. Richard Martin, Jr. from Bon Air, Virginia, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "bali": {
+    "file": "bali.webp",
+    "title": "Jatiluwih UNESCO rice terraces.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jatiluwih_UNESCO_rice_terraces.jpg",
+    "author": "Imacim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "topkapi": {
+    "file": "topkapi.webp",
+    "title": "Gate of Salutation.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Salutation.jpg",
+    "author": "Joseolgon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "ankara": {
+    "file": "ankara.webp",
+    "title": "Anıtkabir, Ankara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir,_Ankara.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "izmir": {
+    "file": "izmir.webp",
+    "title": "İzmir Saat Kulesi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_Saat_Kulesi.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "bursa": {
+    "file": "bursa.webp",
+    "title": "Bursa Ulu Cami.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bursa_Ulu_Cami.jpg",
+    "author": "Hcanardic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "london": {
+    "file": "london.webp",
+    "title": "Palace of Westminster from the dome on Methodist Central Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+    "author": "© User:Colin / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "tokyo": {
+    "file": "tokyo.webp",
+    "title": "Tokyo Tower and around Skyscrapers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_and_around_Skyscrapers.jpg",
+    "author": "Volfgang (talk)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "newyork": {
+    "file": "newyork.webp",
+    "title": "New York City skyline.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_City_skyline.jpg",
+    "author": "William Warby",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "sydney": {
+    "file": "sydney.webp",
+    "title": "Sydney Opera House Sails.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+    "author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "rio": {
+    "file": "rio.webp",
+    "title": "Rio de Janeiro - RJ.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_-_RJ.jpg",
+    "author": "Rodrigosilvestri",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "barcelona": {
+    "file": "barcelona.webp",
+    "title": "Sagrada Familia 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "amsterdam": {
+    "file": "amsterdam.webp",
+    "title": "Amsterdam canals.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_canals.jpg",
+    "author": "Bachrach44",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "prague": {
+    "file": "prague.webp",
+    "title": "Charles Bridge Prague.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_Prague.jpg",
+    "author": "DOWIMA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "athens": {
+    "file": "athens.webp",
+    "title": "The Parthenon in Athens.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "cairo": {
+    "file": "cairo.webp",
+    "title": "Cairo From Tower (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
+    "author": "Wael El Sisi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "florence": {
+    "file": "florence.webp",
+    "title": "Florence Duomo from Michelangelo hill.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "luzern": {
+    "file": "luzern.webp",
+    "title": "Luzern Kapellbrücke.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luzern_Kapellbr%C3%BCcke.jpg",
+    "author": "Benjamin Frey",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "singapore": {
+    "file": "singapore.webp",
+    "title": "Marina Bay Sands in the evening - 20101120.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_in_the_evening_-_20101120.jpg",
+    "author": "Someformofhuman",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "edinburgh": {
+    "file": "edinburgh.webp",
+    "title": "Edinburgh Castle from the south east.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_the_south_east.JPG",
+    "author": "Kim Traynor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "vienna": {
+    "file": "vienna.webp",
+    "title": "Wien - Stephansdom (1).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  },
+  "sanfrancisco": {
+    "file": "sanfrancisco.webp",
+    "title": "Golden Gate Bridge as seen from Battery East.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "author": "© Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "retrieved": "2026-12-10",
+    "changes": "EXIF orientation, WebP encoding and resizing; framed crops in UI"
+  }
+}

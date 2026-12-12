@@ -1,0 +1,132 @@
+{
+  "release": {
+    "product": "Atlas",
+    "version": "1.0.0",
+    "cloudflareVersionId": "ef649bce-f5b9-41f5-9032-950913c9daf1"
+  },
+  "package": {
+    "assetCount": 254,
+    "distBytes": 6441781,
+    "largest": [
+      {
+        "file": "data/world.json",
+        "bytes": 756420
+      },
+      {
+        "file": "assets/index-CovyACUR.js",
+        "bytes": 414704
+      },
+      {
+        "file": "assets/three-webgl-B1vU-bO2.js",
+        "bytes": 352380
+      },
+      {
+        "file": "media/peru.webp",
+        "bytes": 332380
+      },
+      {
+        "file": "data/places.json",
+        "bytes": 287549
+      }
+    ],
+    "precacheCount": 236,
+    "precacheBytes": 4565820,
+    "startupJs": 423479,
+    "startupJsGzip": 136730,
+    "threeJs": 571547,
+    "threeJsGzip": 142330,
+    "geography": [
+      {
+        "file": "data/cities.json",
+        "bytes": 231627
+      },
+      {
+        "file": "data/countries.json",
+        "bytes": 106232
+      },
+      {
+        "file": "data/ODbL.txt",
+        "bytes": 25313
+      },
+      {
+        "file": "data/places.json",
+        "bytes": 287549
+      },
+      {
+        "file": "data/population.json",
+        "bytes": 6855
+      },
+      {
+        "file": "data/world.json",
+        "bytes": 756420
+      },
+      {
+        "file": "media/earth-atlas.webp",
+        "bytes": 121334
+      },
+      {
+        "file": "media/earth-color.webp",
+        "bytes": 216576
+      }
+    ]
+  },
+  "live": {
+    "origin": "https://atlas-app.iz-app.workers.dev",
+    "serviceWorker": "1.0.0-6af4fcc67b89",
+    "headers": "pass",
+    "manifestIcons": "pass",
+    "liveApp": "pass",
+    "offlineMap": "pass",
+    "responsiveViewports": [
+      "320x640",
+      "360x800",
+      "375x812",
+      "390x844",
+      "393x852",
+      "412x915",
+      "430x932",
+      "600x960",
+      "768x1024",
+      "820x1180",
+      "1024x1366",
+      "1180x820",
+      "1280x800",
+      "1440x900",
+      "1920x1080"
+    ],
+    "appExternalOrigins": [],
+    "appAssetErrors": [],
+    "pageErrors": [],
+    "mobileMapZoom": "pass"
+  },
+  "performanceSample": {
+    "environment": "Chromium Windows, 1440x900 CSS px, DPR 1, ANGLE SwiftShader software WebGL",
+    "start": {
+      "readyMs": 1428,
+      "networkBytes": 1104575,
+      "draws": 9
+    },
+    "quietDraws": 0,
+    "autoRenderFramesPerSecond": 36.9,
+    "capitalLayerRenderFramesPerSecond": 36.3,
+    "drawsAfterLeaving": 0,
+    "fallback": {
+      "readyMs": 2589,
+      "visibleShapes": 241
+    },
+    "cache": {
+      "atlas-shell-1.0.0-60fdeaf0c18a": 4510217
+    }
+  },
+  "tests": {
+    "vitestPassed": 5,
+    "livePlaywrightPassed": 16,
+    "livePlaywrightSkipped": 8,
+    "engines": [
+      "Chromium",
+      "WebKit",
+      "Firefox"
+    ],
+    "npmAuditKnownVulnerabilities": 0
+  }
+}

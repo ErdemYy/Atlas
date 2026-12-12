@@ -1,0 +1,88 @@
+import { expect,test } from '@playwright/test';
+test('Turkish search, country detail, visit, and isolated personal data',async({page})=>{
+ await page.goto('/');
+ await page.getByRole('textbox',{name:'Ülke, şehir veya yer ara'}).fill('Istanbul');
+ await page.getByRole('link',{name:/İstanbul/}).first().click();
+ await expect(page.getByRole('heading',{name:'İstanbul',exact:true})).toBeVisible();
+ await page.getByLabel('Keşif durumum').selectOption('Ziyaret ettim');
+ await page.getByRole('link',{name:'Ziyaret kaydı ekle'}).click();
+ await page.getByLabel('Kişisel not').fill('Atlas test ziyareti');
+ await page.getByRole('button',{name:'Kaydet',exact:true}).click();
+ await expect(page.getByText('Atlas test ziyareti')).toBeVisible();
+ await page.goto('/ilerleme');
+ await expect(page.getByText('1 / 195',{exact:true}).first()).toBeVisible();
+ await page.goto('/country/JP');
+ await expect(page.getByRole('heading',{name:'Japonya',exact:true})).toBeVisible();
+});
+test('create route, arrange stops, add a day and persist',async({page})=>{
+ await page.goto('/rota/yeni');
+ await page.getByLabel('Rota adı').fill('Atlas deneme rotası');
+ await page.getByLabel('Durak ekle').selectOption('country:TR');
+ await page.getByLabel('Durak ekle').selectOption('country:IT');
+ await page.getByRole('button',{name:'Durağı yukarı taşı'}).nth(1).click();
+ await page.getByRole('button',{name:'Gün ekle'}).click();
+ await page.getByLabel('Gün başlığı').fill('İlk gün');
+ await page.getByRole('button',{name:'Rotayı Kaydet'}).click();
+ await expect(page.getByRole('heading',{name:'Atlas deneme rotası'})).toBeVisible();
+ await expect(page).toHaveURL(/\/rota\/[0-9a-f-]{36}$/);
+ await page.reload({waitUntil:'domcontentloaded'});
+ await expect(page.getByLabel('Gün başlığı')).toHaveValue('İlk gün');
+ await expect(page.locator('.stop-list').first().locator('li').first()).toContainText('İtalya');
+});
+test('2D fallback retains map access',async({page})=>{
+ await page.addInitScript(()=>{
+   const get=HTMLCanvasElement.prototype.getContext;
+   HTMLCanvasElement.prototype.getContext=function(type:string,...args:unknown[]){
+     return type.startsWith('webgl')?null:Reflect.apply(get,this,[type,...args]);
+   } as typeof HTMLCanvasElement.prototype.getContext;
+ });
+ await page.goto('/');
+ await expect(page.getByText('2D harita etkin')).toBeVisible({timeout:45000});
+ await page.getByText('Listeden seç').click();
+ await page.getByLabel('Ülke veya şehir').selectOption('country:TR');
+ await expect(page.getByRole('link',{name:'Ülkeyi Keşfet'})).toBeVisible();
+});
+test('installed shell reopens a deep link offline',async({page,context})=>{
+ await page.goto('/');
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+ await context.setOffline(true);
+ await page.goto('/country/JP');
+ await expect(page.getByRole('heading',{name:'Japonya',exact:true})).toBeVisible();
+ await page.goto('/rota/yeni');
+ await page.getByLabel('Rota adı').fill('Çevrimdışı rota');
+ await page.getByRole('button',{name:'Rotayı Kaydet'}).click();
+ await expect(page.getByRole('heading',{name:'Çevrimdışı rota'})).toBeVisible();
+});
+test('encrypted backup rejects wrong password, then restores a profile',async({page,browser},testInfo)=>{
+ test.skip(testInfo.project.name!=='chromium','Cryptography integration runs in Chromium');
+ await page.goto('/profil');
+ await page.getByRole('button',{name:'Profili Düzenle'}).click();
+ await page.getByLabel('İsim').fill('Atlas QA');
+ await page.getByRole('button',{name:'Profili Kaydet'}).click();
+ await expect(page.getByText('Profil kaydedildi.')).toBeVisible();
+ await page.goto('/veriler');
+ await page.getByRole('button',{name:'Yedek Oluştur',exact:true}).click();
+ await page.getByLabel('Parolayla şifrele').check();
+ await page.getByLabel('Yedek parolası').fill('test-parola-2026');
+ const downloadPromise=page.waitForEvent('download');
+ await page.getByRole('button',{name:'Yedeği İndir'}).click();
+ const file=await downloadPromise;
+ const backup=testInfo.outputPath('test.atlasbackup');
+ await file.saveAs(backup);
+ const isolated=await browser.newContext({baseURL:testInfo.project.use.baseURL});
+ const target=await isolated.newPage();
+ await target.goto('/veriler');
+ await target.getByRole('button',{name:'Yedekten Geri Yükle',exact:true}).click();
+ await target.getByLabel('Atlas yedek dosyası').setInputFiles(backup);
+ await target.getByLabel('Parola (şifreli yedek için)').fill('yanlis-parola-2026');
+ await target.getByRole('button',{name:'Yedeği Doğrula'}).click();
+ await expect(target.getByRole('alert')).toContainText('Yedek açılamadı');
+ await target.getByLabel('Parola (şifreli yedek için)').fill('test-parola-2026');
+ await target.getByRole('button',{name:'Yedeği Doğrula'}).click();
+ await target.getByRole('button',{name:'Verilerimi Değiştir'}).click();
+ await expect(target.getByText('Yedek geri yüklendi.')).toBeVisible();
+ await target.goto('/profil');
+ await expect(target.getByRole('heading',{name:'Atlas QA'})).toBeVisible();
+ await isolated.close();
+});

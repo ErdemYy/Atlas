@@ -1,0 +1,118 @@
+{
+  "version": "1.1.0",
+  "cloudflareVersionId": "dfc168a0-2fec-4aac-9abc-d7026f5e54b2",
+  "package": {
+    "assetCount": 280,
+    "distBytes": 14179964,
+    "largest": [
+      {
+        "file": "data/world-detail.json",
+        "bytes": 3041109
+      },
+      {
+        "file": "data/flags-offline.json",
+        "bytes": 1356937
+      },
+      {
+        "file": "data/world.json",
+        "bytes": 744151
+      },
+      {
+        "file": "assets/index-DhRJAw-Z.js",
+        "bytes": 417301
+      },
+      {
+        "file": "data/cities.json",
+        "bytes": 365749
+      }
+    ],
+    "precacheCount": 45,
+    "precacheBytes": 7886948,
+    "startupJs": 426076,
+    "startupJsGzip": 137980,
+    "threeJs": 572256,
+    "threeJsGzip": 142529,
+    "geography": [
+      {
+        "file": "data/cities.json",
+        "bytes": 365749
+      },
+      {
+        "file": "data/countries.json",
+        "bytes": 159523
+      },
+      {
+        "file": "data/flags-offline.json",
+        "bytes": 1356937
+      },
+      {
+        "file": "data/ODbL.txt",
+        "bytes": 25313
+      },
+      {
+        "file": "data/photo-index.json",
+        "bytes": 1055
+      },
+      {
+        "file": "data/places.json",
+        "bytes": 288573
+      },
+      {
+        "file": "data/population.json",
+        "bytes": 6855
+      },
+      {
+        "file": "data/world-detail.json",
+        "bytes": 3041109
+      },
+      {
+        "file": "data/world.json",
+        "bytes": 744151
+      },
+      {
+        "file": "media/earth-atlas.webp",
+        "bytes": 121334
+      },
+      {
+        "file": "media/earth-color.webp",
+        "bytes": 216576
+      }
+    ]
+  },
+  "production": {
+    "production": "https://atlas-app.iz-app.workers.dev",
+    "workerCache": "atlas-shell-1.1.0-de104dec51d3",
+    "verifiedPhotos": 34,
+    "inlineAppleTouchIcon": true,
+    "safariRootPNG": true,
+    "iconCSP": true,
+    "offlineFlagCount": 195
+  },
+  "catalog": {
+    "countries": 195,
+    "cities": 638,
+    "editorialCityProfiles": 113,
+    "gazetteerCityProfiles": 525,
+    "places": 674,
+    "licensedPhotographs": 34
+  },
+  "geography": {
+    "defaultGeometries": 242,
+    "detailedGeometries": 258,
+    "matchedCountryIds": 195,
+    "internationalLines": 439,
+    "administrativeLines": 20,
+    "disputedLines": 90,
+    "claimLines": 41
+  },
+  "tests": {
+    "vitestPassed": 5,
+    "localPlaywrightPassed": 25,
+    "finalTargetedLocalPassed": 9,
+    "firstLivePasses": 22,
+    "separateWebKitLiveRechecksPassed": 3,
+    "liveVerifiedScenarios": 25,
+    "skippedBrowserScenarios": 8,
+    "npmKnownVulnerabilities": 0
+  }
+}
